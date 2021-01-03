@@ -4,5 +4,9 @@ The Pfizer Vaccine was recently approved in multiple countries across the world.
 
 ### **Data**
 
-The project leverages Foursquare location data to identify neighborhoods in Toronto and suitable locations of storage of vaccines to minimize transportation costs and ensure equitable and efficient distribution of vaccines. The project scrapes the Wikipedia Page (https://en.wikipedia.org/wiki/List_of_postal_codes_of_Canada:_M) to obtain the data that is in the table of postal codes and transform the data into a pandas data frame. 
+The project leverages Foursquare location data to identify neighborhoods in New York and suitable locations of storage of vaccines to minimize transportation costs and ensure equitable and efficient distribution of vaccines. The project scrapes the following page (https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-DS0701EN-SkillsNetwork/labs/newyork_data.json) to obtain the data that is in the table of postal codes and transform the data into a pandas data frame. 
 The data scraped from the given Wikipedia page along with the corresponding latitudes and longitudes of the neighborhoods will be used to plot the neighborhoods using the Folium package on Python. The data frame will then be used to search for hospitals and healthcare centers in the given neighborhoods by making a call to the Foursquare API and leveraging Foursquare location data. 
+Data obtained from the web page (https://raw.githubusercontent.com/nychealth/coronavirus-data/master/latest/last7days-by-modzcta.csv) was scraped to obtain the number of Covid-19 cases per neighborhood.
+
+**## # Methodology**
+
